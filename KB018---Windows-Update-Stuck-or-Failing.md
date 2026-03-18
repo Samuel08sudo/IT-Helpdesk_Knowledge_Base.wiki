@@ -14,13 +14,13 @@ Corrupted Windows Update cache, Windows Update service stopped, or insufficient 
 1. Check disk space — Windows Update needs at least 10 GB free: This PC → check C: drive
 2. Run Windows Update Troubleshooter: Settings → Update & Security → Troubleshoot → Windows Update → Run
 3. Stop Windows Update service and clear cache (run as Admin in Command Prompt):
-net stop wuauserv
-net stop cryptSvc
-net stop bits
-ren C:\Windows\SoftwareDistribution SoftwareDistribution.old
-net start wuauserv
-net start cryptSvc
-net start bits
+- net stop wuauserv
+- net stop cryptSvc
+- net stop bits
+- ren C:\Windows\SoftwareDistribution SoftwareDistribution.old
+- net start wuauserv
+- net start cryptSvc
+- net start bits
 4. Retry Windows Update after clearing cache
 5. If specific error code persists, run: sfc /scannow in Admin Command Prompt
 
