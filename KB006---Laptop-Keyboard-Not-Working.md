@@ -11,12 +11,13 @@ Category: Hardware | Severity: High | Est. resolution: 15 minutes
 Physical damage, driver corruption, Filter Keys accidentally enabled, or debris under keys.
 
 ## Resolution Steps
-Connect an external USB keyboard — if it works, the issue is the built-in keyboard hardware
-Restart the laptop — driver glitches often self-resolve on reboot
-Check Ease of Access: Settings → Ease of Access → Keyboard → confirm Filter Keys and Sticky Keys are OFF
-Open Device Manager → Keyboards → right-click keyboard driver → Uninstall → restart (Windows reinstalls automatically)
-Inspect physically for debris — use compressed air to clean under keys
-If only specific keys fail after all above: physical keyboard damage — arrange hardware replacement
+1. Connect an external USB keyboard — if it works, the issue is the built-in keyboard hardware
+2. Restart the laptop — driver glitches often self-resolve on reboot
+3. Check Ease of Access: Settings → Ease of Access → Keyboard → confirm Filter Keys and Sticky Keys are OFF
+4. Open Device Manager → Keyboards → right-click keyboard driver → Uninstall → restart (Windows reinstalls automatically)
+5. Inspect physically for debris — use compressed air to clean under keys
+6. If only specific keys fail after all above: physical keyboard damage — arrange hardware replacement
+
 ## Verification
 Open Notepad and test all keys including function row, number row, and special characters.
 
