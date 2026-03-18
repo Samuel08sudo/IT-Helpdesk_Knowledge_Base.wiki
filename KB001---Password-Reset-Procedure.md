@@ -1,34 +1,29 @@
-## Categories
 
-### Account & Access (4 articles)
-- [[KB001 - Password Reset Procedure]]
-- [[KB002 - Account Lockout Resolution]]
-- [[KB003 - New User Account Setup]]
-- [[KB004 - Account Disable and Offboarding]]
+# KB001 — Password Reset Procedure
 
-### Hardware (4 articles)
-- [[KB005 - Monitor Not Displaying]]
-- [[KB006 - Laptop Keyboard Not Working]]
-- [[KB007 - Printer Offline or Not Printing]]
-- [[KB008 - PC Will Not Power On]]
+Category: Account & Access | Severity: High | Est. resolution: 5 minutes
 
-### Network & Connectivity (4 articles)
-- [[KB009 - No Internet Connection]]
-- [[KB010 - VPN Connection Issues]]
-- [[KB011 - Wi-Fi Dropping or Slow]]
-- [[KB012 - Cannot Access Network Drive]]
+## Symptoms
+— User cannot log into Windows or web applications
+— Error: "The username or password is incorrect"
+— User reports forgetting their password
 
-### Microsoft 365 & Email (4 articles)
-- [[KB013 - Outlook Not Syncing]]
-- [[KB014 - Cannot Send or Receive Email]]
-- [[KB015 - Microsoft Teams Audio Issues]]
-- [[KB016 - OneDrive Sync Errors]]
+## Root Cause
+Password has expired per domain policy, user has forgotten it, or it was manually reset by another admin and not communicated to the user.
 
-### Software & OS (4 articles)
-- [[KB017 - Application Crashing or Freezing]]
-- [[KB018 - Windows Update Stuck or Failing]]
-- [[KB019 - BitLocker Recovery Key Request]]
-- [[KB020 - Slow Computer Performance]]
+## Resolution Steps
+Verify user identity — confirm full name, department, and employee ID before any reset
+Open Active Directory Users and Computers on DC01
+Locate the user account in the _USERS OU
+Right-click the user → Reset Password
+Enter a temporary password: Temp@[Month][Year] e.g. Temp@March2026
+Tick "User must change password at next logon"
+Click OK
+Communicate the temporary password to the user via phone — never email
+Confirm user can log in successfully with the temporary password
+## Verification
+User confirms successful login and completes the forced password change prompt.
 
----
-*Maintained by: Samuel Thomas | Last updated: March 2026*
+## Prevention / Notes
+Remind user of the 90-day password policy. If this is a recurring request from the same user, consider enrolling them in Self-Service Password Reset (SSPR). Escalate to senior admin if account shows signs of compromise.
+
